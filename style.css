@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+    background-image: linear-gradient(to right, black, #451095);
+}
+
+.navbar {
+    background-color: #424FFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 30px;
+}
+
+.navbar .logo-img img {
+    width: 150px;
+}
+
+.navbar .search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.search input {
+    width: 400px;
+    height: 50px;
+    border-radius: 30px;
+    border: 0;
+    padding: 5px 30px;
+}
+
+.search a {
+    color: white;
+    font-size: 30px;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #11131a;
+    color: white;
+    width: 1450px;
+    margin: 30px auto;
+    border-radius: 35px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 30px;
+    padding: 2px;
+    background: linear-gradient(45deg, yellow, red, blue, green);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+}
+
+.main .left-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.main .left-image img {
+    width: 600px;
+    height: 600px;
+    border-radius: 30px;
+    transition: transform 0.5s ease;
+    padding: 30px 0;
+}
+
+.main .left-image img:hover {
+    transform: scale(1.05);
+}
+
+.main .left-image .icon-heart {
+    content: "";
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    font-size: 35px;
+    border: 1.5px solid #fc0000;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.main .left-image .icon-heart i {
+    color: #fc0000;
+}
+
+.main .right-content {
+    padding: 0 60px;
+}
+
+.main .right-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.main .right-content p {
+    font-size: 16px;
+    color: #d1d1d1;
+    margin-bottom: 20px;
+}
+
+.icon-star i {
+    font-size: 24px;
+    color: gold;
+    margin-right: 5px;
+}
+
+.price {
+    margin-top: 15px;
+}
+
+.price i {
+    font-size: 25px;
+}
+
+.price strong {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+button {
+    background-color: gold;
+    color: black;
+    padding: 20px 30px;
+    font-size: 20px;
+    font-weight: 600;
+    border: 0;
+    border-radius: 30px;
+    margin-top: 25px;
+}
